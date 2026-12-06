@@ -1,0 +1,8 @@
+# Bundle patch for the humanize-ai-draft plugin: one host-half row that
+# registers the AI-draft humanizer tools (humanize_scan / humanize_rewrite /
+# humanize_profile). The row id stays in this package's own namespace (the
+# loader keeps ONE entry per id across every bundle, later wins, and a shared
+# id is a silent loss), and the row's name is exactly the package name.
+- insert:
+    - id: humanize-ai-draft
+      name: 'humanize-ai-draft'

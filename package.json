@@ -1,0 +1,26 @@
+{
+  "name": "humanize-ai-draft",
+  "description": "AI初稿去痕迹审核改写工具：基于15篇真人文章提炼的风格标准，诊断AI痕迹（humanize_scan）、规则化去痕改写（humanize_rewrite）、输出真人风格标准（humanize_profile），用于将AI文章初稿改写为通过朱雀AI检测的人工特征文本（人工特征>40%，AI特征0%）。",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./index.js",
+  "dsh": {
+    "engines": {
+      "dsh": ">=0.2.1-rc.2"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh": ">=0.2.1-rc.2",
+    "@deepseek-ai/dsh-tools": ">=0.2.1-rc.2"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "style-profile.md"
+  ],
+  "license": "MIT"
+}
